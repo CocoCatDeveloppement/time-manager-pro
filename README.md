@@ -1,4 +1,4 @@
-# Welcome to my time mnaager ! 
+# Welcome to my time manager ! 
 
 # Input your activity and the hour 
 
